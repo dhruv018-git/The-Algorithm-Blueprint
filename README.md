@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0013-roman-to-integer) |
+| [0128-longest-consecutive-sequence](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0349-intersection-of-two-arrays) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0189-rotate-array) |
@@ -197,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/dhruv018-git/The-Algorithm-Blueprint/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
